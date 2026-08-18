@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jysca Cybel — Du pixel au code</title>
+<meta name="description" content="Jysca Cybel — designer &amp; développeuse freelance basée au Bénin. Sites web, identité visuelle, portfolios sur-mesure et workflows boostés à l'IA.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="topbar">
+  <span class="topbar__mark">JC</span>
+  <nav class="topbar__nav" aria-label="Navigation principale">
+    <a href="#profil">Profil</a>
+    <a href="#services">Services</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO — SLIDER PIXEL / CODE ================= -->
+  <section class="hero" id="hero" style="--split: 50%">
+    <div class="hero__side hero__side--pixel" aria-hidden="false">
+      <p class="hero__eyebrow">Design</p>
+      <h1 class="hero__word hero__word--serif">Du pixel</h1>
+      <p class="hero__tag">Identité visuelle · UI/UX · Motion</p>
+    </div>
+
+    <div class="hero__side hero__side--code" aria-hidden="false">
+      <p class="hero__eyebrow">Développement</p>
+      <h1 class="hero__word hero__word--mono">au code.</h1>
+      <p class="hero__tag">HTML · CSS · JS · React · Python</p>
+    </div>
+
+    <div class="hero__divider" style="left: var(--split)">
+      <div
+        class="hero__handle"
+        role="slider"
+        tabindex="0"
+        aria-label="Curseur pixel / code"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="50"
+        aria-orientation="horizontal"
+      >
+        <span class="hero__handle-glyph">&lt;/&gt;</span>
+      </div>
+    </div>
+
+    <p class="hero__hint">glisse — ou utilise les flèches</p>
+
+    <div class="hero__identity">
+      <p class="hero__name">Jysca Cybel</p>
+      <p class="hero__role">Designer &amp; développeuse freelance — Bénin</p>
+    </div>
+  </section>
+
+  <!-- ================= PROFIL ================= -->
+  <section class="section" id="profil">
+    <p class="section__eyebrow">Profil</p>
+    <h2 class="section__title">Une double formation,<br>un seul geste créatif.</h2>
+    <div class="profil__grid">
+      <div class="profil__portrait-wrap">
+        <img src="assets/jysca-portrait.jpg" alt="Photo de profil de Jysca Cybel" class="profil__portrait">
+      </div>
+      <div class="profil__body">
+        <p>
+          J'ai 20 ans, je suis basée au Bénin et je travaille en freelance sous le nom
+          <span class="hl">du pixel au code</span> — une manière de dire que je ne choisis pas
+          entre penser une interface et la construire. Le matin je peux dessiner une identité
+          de marque dans Figma, l'après-midi coder le site qui la porte.
+        </p>
+        <p>
+          Design : Figma, Adobe Suite, branding, UI/UX, motion design.<br>
+          Code : HTML, CSS, JavaScript, React, Python, Git.<br>
+          Et de plus en plus, l'IA comme accélérateur — pas comme raccourci — dans les deux mondes.
+        </p>
+      </div>
+    </div>
+    <ul class="profil__stack" aria-label="Outils principaux">
+      <li>Figma</li><li>Adobe Suite</li><li>React</li><li>Python</li><li>Git</li><li>IA générative</li>
+    </ul>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section section--dark" id="services">
+    <p class="section__eyebrow">Services</p>
+    <h2 class="section__title">Ce que je peux construire pour toi.</h2>
+
+    <div class="services">
+
+      <article class="service">
+        <p class="service__index">Web</p>
+        <h3 class="service__title">Création de site web</h3>
+        <p class="service__desc">
+          Sites vitrines et applications web sur-mesure, du wireframe au déploiement.
+          Code propre, rapide, responsive — pensé pour évoluer.
+        </p>
+        <a class="service__cta" href="https://wa.me/229153971036?text=Bonjour%20Jysca%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20cr%C3%A9ation%20d%27un%20site%20web." target="_blank" rel="noopener">
+          Discuter sur WhatsApp →
+        </a>
+      </article>
+
+      <article class="service">
+        <p class="service__index">Design</p>
+        <h3 class="service__title">Graphisme &amp; identité visuelle</h3>
+        <p class="service__desc">
+          Logos, chartes graphiques, supports de communication. Une identité cohérente,
+          déclinable partout où ta marque doit apparaître.
+        </p>
+        <a class="service__cta" href="https://wa.me/229153971036?text=Bonjour%20Jysca%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20un%20projet%20de%20graphisme%2Fidentit%C3%A9%20visuelle." target="_blank" rel="noopener">
+          Discuter sur WhatsApp →
+        </a>
+      </article>
+
+      <article class="service">
+        <p class="service__index">IA</p>
+        <h3 class="service__title">Workflows boostés à l'IA</h3>
+        <p class="service__desc">
+          Intégration d'outils IA dans tes process de design et de dev : génération
+          d'assets, automatisation, prototypage accéléré.
+        </p>
+        <a class="service__cta" href="https://wa.me/229153971036?text=Bonjour%20Jysca%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20l%27int%C3%A9gration%20de%20l%27IA%20dans%20mon%20projet." target="_blank" rel="noopener">
+          Discuter sur WhatsApp →
+        </a>
+      </article>
+
+      <article class="service">
+        <p class="service__index">Vitrine</p>
+        <h3 class="service__title">Création de portfolio</h3>
+        <p class="service__desc">
+          Un portfolio qui te ressemble, conçu et codé sur-mesure — pour designers,
+          développeurs, photographes, créatifs de tous horizons.
+        </p>
+        <a class="service__cta" href="https://wa.me/229153971036?text=Bonjour%20Jysca%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20la%20cr%C3%A9ation%20d%27un%20portfolio." target="_blank" rel="noopener">
+          Discuter sur WhatsApp →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= PROJETS ================= -->
+  <section class="section" id="projets">
+    <p class="section__eyebrow">Projets</p>
+    <h2 class="section__title">Quelques réalisations récentes.</h2>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="project__head">
+          <h3 class="project__name">Noctra</h3>
+          <span class="project__tag">Site web</span>
+        </div>
+        <p class="project__problem"><strong>Besoin :</strong> une marque lifestyle voulait une vitrine rapide, sans back-office, pour lancer sa collection.</p>
+        <p class="project__solution"><strong>Réponse :</strong> site statique HTML/CSS/JS, animations au scroll, hébergé sur GitHub Pages. Chargement instantané, zéro dépendance serveur.</p>
+        <p class="project__stack">HTML · CSS · JavaScript · GitHub Pages</p>
+      </article>
+
+      <article class="project">
+        <div class="project__head">
+          <h3 class="project__name">Vela</h3>
+          <span class="project__tag">Graphisme</span>
+        </div>
+        <p class="project__problem"><strong>Besoin :</strong> un atelier créatif cherchait une identité visuelle capable de tenir sur tous ses supports, du web au print.</p>
+        <p class="project__solution"><strong>Réponse :</strong> logo, palette, typographies et charte complète livrés en système modulaire, déclinable sans perte de cohérence.</p>
+        <p class="project__stack">Figma · Adobe Illustrator · Charte graphique</p>
+      </article>
+
+      <article class="project">
+        <div class="project__head">
+          <h3 class="project__name">Kodia</h3>
+          <span class="project__tag">IA</span>
+        </div>
+        <p class="project__problem"><strong>Besoin :</strong> accélérer la production de variantes de maquettes sans sacrifier la cohérence du design system.</p>
+        <p class="project__solution"><strong>Réponse :</strong> workflow assisté par IA générative pour explorer des variations d'UI en amont, puis affinage manuel en Figma.</p>
+        <p class="project__stack">IA générative · Figma · Design system</p>
+      </article>
+
+      <article class="project">
+        <div class="project__head">
+          <h3 class="project__name">JRADAR</h3>
+          <span class="project__tag">Web app</span>
+        </div>
+        <p class="project__problem"><strong>Besoin :</strong> les commerces locaux au Bénin manquent de visibilité en ligne, faute d'annuaire fiable et géolocalisé.</p>
+        <p class="project__solution"><strong>Réponse :</strong> annuaire d'entreprises locales avec tri par proximité GPS (formule de Haversine), inscription des commerces avec upload de logo, backend Firebase Firestore et fiches mises en avant pour la visibilité des commerçants.</p>
+        <p class="project__stack">HTML · CSS · JavaScript · Firebase Firestore</p>
+      </article>
+
+      <article class="project">
+        <div class="project__head">
+          <h3 class="project__name">Studio Ren</h3>
+          <span class="project__tag">Portfolio</span>
+        </div>
+        <p class="project__problem"><strong>Besoin :</strong> un photographe voulait un portfolio qui laisse respirer ses visuels, sans gabarit générique.</p>
+        <p class="project__solution"><strong>Réponse :</strong> portfolio sur-mesure en HTML/CSS/JS, mise en page pensée comme une galerie, temps de chargement optimisé.</p>
+        <p class="project__stack">HTML · CSS · JavaScript</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= CLIENTS ================= -->
+  <section class="section" id="clients">
+    <p class="section__eyebrow">Collaborations</p>
+    <h2 class="section__title">Des entreprises qui me font confiance.</h2>
+
+    <div class="clients">
+
+      <article class="client">
+        <div class="client__logo-wrap">
+          <img src="assets/winner-english-club-logo.jpg" alt="Logo de Winner English Club" class="client__logo">
+        </div>
+        <div class="client__info">
+          <h3 class="client__name">Winner English Club</h3>
+          <p class="client__desc">École de langue — site vitrine conçu et développé sur-mesure.</p>
+          <a class="client__link" href="https://winner-dreamer.github.io/WINNER-ENGLISH-CLUB2/" target="_blank" rel="noopener">
+            Voir le site →
+          </a>
+        </div>
+      </article>
+
+      <article class="client client--text-only">
+        <div class="client__info">
+          <h3 class="client__name">Digit Communication</h3>
+          <p class="client__desc">Agence de communication — collaboration en design &amp; développement.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section--dark contact" id="contact">
+    <p class="section__eyebrow">Contact</p>
+    <h2 class="section__title">Discutons de ton projet.</h2>
+    <p class="contact__lead">
+      Que ce soit pour un site, une identité visuelle ou un portfolio — le plus simple,
+      c'est de m'écrire directement.
+    </p>
+    <div class="contact__links">
+      <a class="contact__primary" href="https://wa.me/229153971036?text=Bonjour%20Jysca%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener">
+        WhatsApp (Bénin) →
+      </a>
+      <a class="contact__secondary" href="https://wa.me/233547752012?text=Bonjour%20Jysca%2C%20j%27aimerais%20discuter%20d%27un%20projet." target="_blank" rel="noopener">
+        +233 05 47 75 20 12
+      </a>
+      <a class="contact__secondary" href="mailto:jyscazenontin@gmail.com">jyscazenontin@gmail.com</a>
+      <a class="contact__secondary" href="#" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>du pixel au code — Jysca Cybel, <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
